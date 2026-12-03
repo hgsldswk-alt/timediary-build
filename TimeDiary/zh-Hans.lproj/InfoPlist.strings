@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "时间日记";
+"CFBundleName" = "时间日记";
+"NSPhotoLibraryUsageDescription" = "读取今天拍摄的照片，按时间放入日记的时间轴。";
+"NSCameraUsageDescription" = "拍张照片放进所选的时间格。";
+"NSFaceIDUsageDescription" = "使用 Face ID 解锁你的日记。";
