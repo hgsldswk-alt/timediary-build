@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Time Diary";
+"CFBundleName" = "Time Diary";
+"NSPhotoLibraryUsageDescription" = "今日撮った写真を撮影時刻に合わせてタイムラインに追加します。";
+"NSCameraUsageDescription" = "撮影した写真を選んだ時間ブロックに追加します。";
+"NSFaceIDUsageDescription" = "Face IDで日記のロックを解除します。";

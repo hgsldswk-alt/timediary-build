@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "時間日記";
+"CFBundleName" = "時間日記";
+"NSPhotoLibraryUsageDescription" = "讀取今天拍攝的照片，按時間放入日記的時間軸。";
+"NSCameraUsageDescription" = "拍張照片放進選取的時間格。";
+"NSFaceIDUsageDescription" = "使用 Face ID 解鎖你的日記。";

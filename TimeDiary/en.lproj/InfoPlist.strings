@@ -1,0 +1,5 @@
+"CFBundleDisplayName" = "Time Diary";
+"CFBundleName" = "Time Diary";
+"NSPhotoLibraryUsageDescription" = "Add photos taken today to your timeline.";
+"NSCameraUsageDescription" = "Take a photo for a time block.";
+"NSFaceIDUsageDescription" = "Unlock your diary with Face ID.";
